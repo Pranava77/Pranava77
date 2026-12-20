@@ -2,7 +2,7 @@
 
 <h1>Pranava Holla</h1>
 
-<p><b>Agentic AI engineer</b> &nbsp;·&nbsp; co-founder of <a href="https://webfixus.com">WEBFIXUS</a> &nbsp;·&nbsp; Bangalore, India</p>
+<p><b>Agentic AI Engineer</b> &nbsp;·&nbsp; co-founder of <a href="https://webfixus.com">WEBFIXUS</a> &nbsp;·&nbsp; Bangalore, India</p>
 
 <p><i>"An agent is only as trustworthy as its boundary: the tools it gets,<br>what needs a person's approval, and what still works when the model doesn't."</i></p>
 
